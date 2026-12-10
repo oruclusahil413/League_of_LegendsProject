@@ -1,10 +1,4 @@
-import seaborn as sns
-import matplotlib.pyplot as plt
-import numpy as np
-
-import matplotlib.gridspec as gridspec
-
-from Pandas.General_Cleaning import champions,TAGS
+from General_Cleaning import champions,TAGS
 "Flattening dataframe for first plot"
 df = champions[TAGS].copy()
 df_flat = df.explode('tags')

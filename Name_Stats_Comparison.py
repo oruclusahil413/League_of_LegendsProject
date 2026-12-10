@@ -1,7 +1,7 @@
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-from Pandas.Rol_Analysis_Pandas import FirstBar,SecondBar,ThirdBar
+from Rol_Analysis_Pandas import FirstBar,SecondBar,ThirdBar
 
 fig,axes=plt.subplots(1,3,figsize=(20,6))
 

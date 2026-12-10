@@ -1,7 +1,6 @@
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-from Pandas.Rol_Analysis_Pandas import df
 from Role_AnalysisMATPLOT import bincount,df_Sorted_by_hp
 
 fig,axes=plt.subplots(1,3,figsize=(15,5))

@@ -1,10 +1,8 @@
-import pandas as pd
 import seaborn as sns
-import numpy as np
 import matplotlib.pyplot as plt
 
-from Pandas.Tag_analysis_Pandas import (df_flat,roles_1_countdictionary,
-                                        roles_2_countdictionary,Roles_1,Roles_2,roleslist)
+from Tag_analysis_Pandas import (df_flat, roles_1_countdictionary,
+                                 roles_2_countdictionary, Roles_1, Roles_2, roleslist)
 
 "PLOT"
 color_palette = {

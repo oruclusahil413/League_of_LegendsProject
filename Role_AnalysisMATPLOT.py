@@ -1,14 +1,12 @@
 import sys
 import os
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), 'src')))
 
-import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-from Pandas.Rol_Analysis_Pandas import df
-from Python_ANI import GameCharacter
+from Rol_Analysis_Pandas import df
 
 df_Sorted_by_hp=df.sort_values(by='hp',ascending=True)
 
